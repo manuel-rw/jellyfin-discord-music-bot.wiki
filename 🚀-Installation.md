@@ -120,3 +120,10 @@ Next, click the "Copy" button and paste it in your ``.env`` file behind ``DISCOR
 ```bash
 yarn start:prod
 ```
+
+## Last step: Enjoy 👏
+
+Congratulations! If everything went well, you have your own Discord bot now.
+Give it a few minutes to start up and register the commands on your server.
+
+Use the ``/help`` if you have any questions.
