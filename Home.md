@@ -1,1 +1,1 @@
-Welcome to the jellyfin-discord-music-bot wiki!
+## [Take me to the installation](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Installation)
