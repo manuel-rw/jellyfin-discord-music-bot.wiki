@@ -115,7 +115,26 @@ After confirming, you'll see a long string and two buttons:
 
 Next, click the "Copy" button and paste it in your ``.env`` file behind ``DISCORD_CLIENT_TOKEN=``
 
-## Step 4: Start application
+## Step 4: Build Application
+You're almost done!
+Before you can start your new Discord bot,
+you must create a production build.
+
+You can do this by entering
+```bash
+yarn build
+```
+
+in the console. This will generate a new directory called ``dist/``
+with a few files in it.
+These files are necessary for getting the bot to work.
+
+> This step must be done each time there's an update.
+> If there is none, you can simply run step 5 each time you'd
+> like to start the bot.
+
+## Step 5: Start application
+If all previous steps went well, you can now start the bot.
 
 ```bash
 yarn start:prod
