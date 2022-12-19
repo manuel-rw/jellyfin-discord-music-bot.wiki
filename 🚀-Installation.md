@@ -31,7 +31,7 @@ Confirm your action by pressing the "Yes, do it!" button:
 
 ![image](https://user-images.githubusercontent.com/30572287/208323621-ec3c4238-5977-48ad-ab05-a4548f596d1d.png)
 
-### Step 1.3: Securing your bot (optional)
+### Step 1.3: Securing your bot
 
 By default, everyone can invite this bot to any server.
 This is bad, because they could exploit vulnerabilities to harm you.
@@ -39,6 +39,11 @@ This is bad, because they could exploit vulnerabilities to harm you.
 For this reason, please uncheck the "Public bot" switch:
 
 ![image](https://user-images.githubusercontent.com/30572287/208323701-c85fe349-f163-4023-9683-143aa64cfbc1.png)
+
+Next, check the "message content intent" switch:
+
+![image](https://user-images.githubusercontent.com/30572287/208374921-ab2afdee-8c8e-43bd-b624-daf3009864c1.png)
+
 
 Make sure to save your changes using the banner blow.
 
