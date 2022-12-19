@@ -147,7 +147,16 @@ yarn start:prod
 
 ## Last step: Enjoy 👏
 
-Congratulations! If everything went well, you have your own Discord bot now.
+Congratulations 🎉! If everything went well, you have your own Discord bot now.
 Give it a few minutes to start up and register the commands on your server.
+
+If you want to make your bot look even better, you can take this optional step:
+1. Go to https://discord.com/developers/applications/ again
+2. Go to your application
+3. Upload a shiny profile picture in the tab "Application" **and** "Bot". \
+I made this modified version, which fits very well: \
+![](https://github.com/manuel-rw/jellyfin-discord-music-bot/raw/master/images/discord-bot-profile-picture.png)
+
+You can use your own as well. 💪
 
 Use the ``/help`` if you have any questions.
