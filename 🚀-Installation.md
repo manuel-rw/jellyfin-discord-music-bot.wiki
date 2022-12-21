@@ -79,23 +79,78 @@ You're good to go to the next step, when you see this popup:
 
 ![image](https://user-images.githubusercontent.com/30572287/208972983-e0e46ee8-cf19-4f80-9ad4-5b2dce40a61f.png)
 
+## Step 2: Running the bot itself
+Until now, you just have configured the bot application for Discord.
+Now, you need to host it somewhere.
 
-## Step 2: Clone the repository
+<table>
+<tr>
+<th>
+Method 1: Use Docker
+</th>
+<th>
+Method 2: Use Docker Compose
+</th>
+<th>
+Method 3: Run from source
+</th>
+</tr>
+<tr>
+<td>
 
+```bash
+docker run \
+-p 3000:3000 \
+-e DISCORD_CLIENT_TOKEN=''
+-e JELLYFIN_SERVER_ADDRESS=''
+-e JELLYFIN_AUTHENTICATION_USERNAME=''
+-e JELLYFIN_AUTHENTICATION_PASSWORD=''
+ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest
+```
+
+</td>
+<td>
+
+```yml
+version: '3.3'
+services:
+  manuel-rw:
+    ports:
+      - '3000:3000'
+    environment:
+      - DISCORD_CLIENT_TOKEN=
+      - JELLYFIN_SERVER_ADDRESS=
+      - JELLYFIN_AUTHENTICATION_USERNAME=
+      - JELLYFIN_AUTHENTICATION_PASSWORD=
+    image: 'ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest'
+```
+
+</td>
+<td>
+
+<p>Warning: This is the most advanced installation method. Usually, you don't need this unless you know what you're doing. This method requires the following software installed on your device:</p>
+
+<ul>
+<li>Git</li>
+<li>NodeJs</li>
+<li>Yarn</li>
+<li>FFmpeg</li>
+</ul>
+
+<b>Step 1: Downloading the source code</b>
 ```bash
 git clone https://github.com/manuel-rw/jellyfin-discord-music-bot.git
 cd jellyfin-discord-music-bot/
 ```
 
-## Step 3: Install dependencies
+<b>Step 2: Install dependencies</b>
 
 ```bash
 yarn
 ```
 
-## Step 4: Create configuration
-The configuration is done using environment variables.
-You can create a ``.env`` file in the root of the project:
+<b>Step 3: Create configuration</b>
+Create a ``.env`` file in the root of the project:
 
 ```env
 DISCORD_CLIENT_TOKEN=
@@ -104,31 +159,9 @@ JELLYFIN_AUTHENTICATION_USERNAME=
 JELLYFIN_AUTHENTICATION_PASSWORD=
 ```
 
-> **WARNING**: These token will grant access to your Jellyfin & Discord server who is able to read this file.
-> No not send this anyone, including if they claim to be from Discord, Jellyfin or this bot.
+Here, you can enter your secrets and credentials.
 
-### Step 4.1: Obtaining your Discord Client Token
-
-Next up, we need to obtain the Discord token.
-Go to your Discord Developer portal from step 1 again and click the button "Reset Token" on your bot:
-
-![image](https://user-images.githubusercontent.com/30572287/208324197-4cc139df-55d6-4b7c-83ea-13a6e74dec9b.png)
-
-Confirm that you want to execute this action:
-
-![image](https://user-images.githubusercontent.com/30572287/208324215-426af4cf-336b-49e3-976b-e5c866d213a2.png)
-
-If you have 2FA enabled, you might be prompted for your OTC (one time code).
-
-After confirming, you'll see a long string and two buttons:
-
-![image](https://user-images.githubusercontent.com/30572287/208324270-02d24bc9-7c89-49eb-a39b-a3400c4e1993.png)
-
-> **NEVER** share this token with anyone!
-
-Next, click the "Copy" button and paste it in your ``.env`` file behind ``DISCORD_CLIENT_TOKEN=``
-
-## Step 4: Build Application
+<b>Step 4: Build Application</b>
 You're almost done!
 Before you can start your new Discord bot,
 you must create a production build.
@@ -142,18 +175,19 @@ in the console. This will generate a new directory called ``dist/``
 with a few files in it.
 These files are necessary for getting the bot to work.
 
-> This step must be done each time there's an update.
-> If there is none, you can simply run step 5 each time you'd
-> like to start the bot.
-
-## Step 5: Start application
+<b>Step 5: Start application</b>
 If all previous steps went well, you can now start the bot.
 
 ```bash
 yarn start:prod
 ```
 
-## Last step: Enjoy 👏
+</td>
+</tr>
+</table>
+
+
+# Completion 💪
 
 Congratulations 🎉! If everything went well, you have your own Discord bot now.
 Give it a few minutes to start up and register the commands on your server.
