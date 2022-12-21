@@ -45,7 +45,10 @@ Next, check the "message content intent" switch:
 ![image](https://user-images.githubusercontent.com/30572287/208374921-ab2afdee-8c8e-43bd-b624-daf3009864c1.png)
 
 
-Make sure to save your changes using the banner blow.
+Make sure to save your changes using the banner blow:
+
+![image](https://user-images.githubusercontent.com/30572287/208972892-8d635387-64e7-4197-b228-c2a57fda8b97.png)
+
 
 ### Step 1.4: Inviting your bot
 
@@ -71,6 +74,11 @@ Select your server and hit "Continue":
 Make sure, that all check boxes are enabled in the following step. Click "Authorize".
 
 ![image](https://user-images.githubusercontent.com/30572287/208324071-0ec85ff7-425b-48db-b1be-848569c7da2c.png)
+
+You're good to go to the next step, when you see this popup:
+
+![image](https://user-images.githubusercontent.com/30572287/208972983-e0e46ee8-cf19-4f80-9ad4-5b2dce40a61f.png)
+
 
 ## Step 2: Clone the repository
 
