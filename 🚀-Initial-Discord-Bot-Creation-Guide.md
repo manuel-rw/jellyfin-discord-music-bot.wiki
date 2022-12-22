@@ -1,5 +1,3 @@
-> Currently, there is no Docker container automatically being built. This will be done in the future, but for now, you'll have to run from source and without container images.
-
 ## Step 1: Creating your Discord Bot
 This Discord bot requires you, to register your own Discord application.
 No worries, this is not complicated and can be done under 5 minutes.
