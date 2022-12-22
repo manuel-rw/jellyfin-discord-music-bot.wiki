@@ -1,3 +1,6 @@
+Thank you for deciding to give this a shot!
+This short guide will guide you through the process of registering your Discord Bot at Discord.
+
 ## Step 1: Creating your Discord Bot
 This Discord bot requires you, to register your own Discord application.
 No worries, this is not complicated and can be done under 5 minutes.
@@ -82,20 +85,3 @@ Until now, you just have configured the bot application for Discord.
 Now, you need to host it somewhere.
 
 Please head over to the continuation of this guide, for finishing your installation.
-
-
-# Completion 💪
-
-Congratulations 🎉! If everything went well, you have your own Discord bot now.
-Give it a few minutes to start up and register the commands on your server.
-
-If you want to make your bot look even better, you can take this optional step:
-1. Go to https://discord.com/developers/applications/ again
-2. Go to your application
-3. Upload a shiny profile picture in the tab "Application" **and** "Bot". \
-I made this modified version, which fits very well: \
-![](https://github.com/manuel-rw/jellyfin-discord-music-bot/raw/master/images/discord-bot-profile-picture.png)
-
-You can use your own as well. 💪
-
-Use the ``/help`` if you have any questions.
