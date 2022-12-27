@@ -84,4 +84,4 @@ You're good to go to the next step, when you see this popup:
 Until now, you just have configured the bot application for Discord.
 Now, you need to host it somewhere.
 
-Please head over to the continuation of this guide, for finishing your installation.
+## [Click here for going to the next chapter of this guide and finishing your installation](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Installation)
