@@ -2,6 +2,8 @@ After going through the Discord bot creation guide, you can finally run the bot 
 There are 3 installation methods you can choose from.
 We recommend Method 2, although it might require some prior knowledge about Docker and container images.
 
+> WARNING: Do not suffix your ``JELLYFIN_SERVER_ADDRESS`` with ``/``, ``/web`` or ``/web/index.html``. This will not work. The URL must end on the base hostname, not on a subpath.
+
 # Method 1: Use Docker run
 You must install the following software:
 - Docker
