@@ -13,7 +13,7 @@ These are the available variables for configuration:
 | Variable | Required | Validation | Usage |
 | -------- |--------- | ---------- | ----- |
 | ``PORT`` | no       | Must be a number, must be higher than 0 | Can be used for adjusting the web server port |
-| ``UPDATER_DISABLE_NOTIFICATIONS`` | no | ``true`` / ``false`` | If enabled, the bot will not check anymore for available updates |
+| ``UPDATER_DISABLE_NOTIFICATIONS`` | no | ``true`` / ``false`` | If disabled, the application will search for a new version each 2 hours on GitHub. If you do not have a connection active to outside, or you don't want to get notified, set this variable to ``true`` |
 | ``DISCORD_CLIENT_TOKEN`` | yes | A string | The Discord secret token you get from the installation guide |
 | ``JELLYFIN_SERVER_ADDRESS`` | yes | The Jellyfin server address, must start with ``http://`` or ``https://`` | This is your Jellyfin server. The bot will communicate with the API of your server |
 | ``JELLYFIN_AUTHENTICATION_USERNAME`` | yes | A string | The username of your bot account. It is recommended, that you create an account only for this bot for security reasons |
