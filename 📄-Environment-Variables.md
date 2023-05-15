@@ -18,3 +18,5 @@ These are the available variables for configuration:
 | ``JELLYFIN_SERVER_ADDRESS`` | yes | The Jellyfin server address, must start with ``http://`` or ``https://`` | This is your Jellyfin server. The bot will communicate with the API of your server |
 | ``JELLYFIN_AUTHENTICATION_USERNAME`` | yes | A string | The username of your bot account. It is recommended, that you create an account only for this bot for security reasons |
 | ``JELLYFIN_AUTHENTICATION_PASSWORD`` | yes | A string | The password of your bot account. |
+| ``LOG_LEVEL`` | LOG | ``ERROR``, ``WARN``, ``LOG``, ``DEBUG``, ``VERBOSE`` | The application log level. ``DEBUG`` and ``VERBOSE`` are normally not recommended, as they clutter your logs. Can be useful if you want to debug your bot. |
+| ``ALLOW_EVERYONE_FOR_DEFAULT_PERMS`` | false | ``true`` / ``false`` | If set to true, the application commands will be available to everyone on new servers. This does not work for existing servers. |
