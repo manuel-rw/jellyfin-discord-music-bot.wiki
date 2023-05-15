@@ -1,4 +1,4 @@
-# 📌 How do I run this myself / get access to this bot?
+# 📌 Installation Guide
 This Discord bot must be self hosted.
 You can run it on almost any device, that has sufficient storage and hardware capabilities - even low end or older devices.
 
