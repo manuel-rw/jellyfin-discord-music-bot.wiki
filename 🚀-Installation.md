@@ -63,7 +63,44 @@ services:
     image: 'ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest'
 ```
 
-## Method 3: Run from source
+## Method 3: K8S
+
+```yml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jellyfin-discord-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: jellyfin-discord
+  template:
+    metadata:
+      labels:
+        app: jellyfin-discord
+    spec:
+      containers:
+        - name: jellyfin
+          image: "ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest"
+          env:
+            - name: DISCORD_CLIENT_TOKEN
+              value: ""
+            - name: JELLYFIN_SERVER_ADDRESS
+              value: ""
+            - name: JELLYFIN_AUTHENTICATION_USERNAME
+              value: ""
+            - name: JELLYFIN_AUTHENTICATION_PASSWORD
+              value: ""
+            - name: JELLYFIN_APP_NAME
+              value: ""
+      dnsPolicy: "None"
+      dnsConfig:
+        nameservers:
+          - 8.8.8.8
+```
+
+## Method 4: Run from source
 
 <p>Warning: This is the most advanced installation method. Usually, you don't need this unless you know what you're doing. This method requires the following software installed on your device:</p>
 
