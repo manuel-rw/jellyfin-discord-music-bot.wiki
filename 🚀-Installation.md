@@ -27,6 +27,9 @@ We recommend Method 1 for the easiest installation.
 
 > WARNING: Do not suffix your ``JELLYFIN_SERVER_ADDRESS`` with ``/``, ``/web`` or ``/web/index.html``. This will not work. The URL must end on the base hostname, not on a subpath.
 
+The required values for the environment variables are documented here: https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%93%84-Environment-Variables .
+Set ``DISCORD_CLIENT_TOKEN`` to your token, that you copied previously.
+
 ## Method 1: Use Docker run
 You must install the following software:
 - Docker
