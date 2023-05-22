@@ -1,8 +1,33 @@
-After you've [created your own Discord bot](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Initial-Discord-Bot-Creation-Guide), it's now time to assign this to your application. For newcomers, method 1 is generally the easiest to use.
+After you've [created your own Discord bot](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Initial-Discord-Bot-Creation-Guide), it's now time to assign this to your application.
+
+# Obtaining the token
+To connect the bot to your application, you must have the Bot token.
+This can be obtained in the "Bot" page:
+
+![image](https://github.com/manuel-rw/jellyfin-discord-music-bot/assets/30572287/98fe93b9-fc56-4e45-b1f7-5699961484c3)
+
+Confirm your action by clicking the blue button:
+
+![image](https://github.com/manuel-rw/jellyfin-discord-music-bot/assets/30572287/26c4f91a-0a2e-4181-9d13-9f2f3eb153cb)
+
+If your account has 2FA enables, you'll be prompted to enter your OTP:
+
+![image](https://github.com/manuel-rw/jellyfin-discord-music-bot/assets/30572287/9e39b31d-5170-4dca-b68c-5e1cb5f28983)
+
+Next, click this button to copy the token:
+
+![image](https://github.com/manuel-rw/jellyfin-discord-music-bot/assets/30572287/00ba1610-c11e-4161-8c99-3f84c1d2cacb)
+
+> **Warning**: Treat the token like a password. It will permit applications to use your bot and all permissions associated with it. If your token is being leaked or shared with other people, they will most likely aim to destroy your server - regardless if your Jellyfin server is reachable from the outside. Do not trust anyone!
+
+# Installing the application
+We use 3 installation methods for installing the bot.
+You may choose any out of them, but some may require some technical knowledge.
+We recommend Method 1 for the easiest installation.
 
 > WARNING: Do not suffix your ``JELLYFIN_SERVER_ADDRESS`` with ``/``, ``/web`` or ``/web/index.html``. This will not work. The URL must end on the base hostname, not on a subpath.
 
-# Method 1: Use Docker run
+## Method 1: Use Docker run
 You must install the following software:
 - Docker
 
@@ -16,7 +41,7 @@ docker run \
 ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest
 ```
 
-# Method 2: Use Docker Compose
+## Method 2: Use Docker Compose
 You must install the following software:
 - Docker
 - Docker Compose
@@ -35,7 +60,7 @@ services:
     image: 'ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest'
 ```
 
-# Method 3: Run from source
+## Method 3: Run from source
 
 <p>Warning: This is the most advanced installation method. Usually, you don't need this unless you know what you're doing. This method requires the following software installed on your device:</p>
 
