@@ -156,3 +156,18 @@ If all previous steps went well, you can now start the bot.
 ```bash
 yarn start:prod
 ```
+
+## Common issues
+### Disallowed intent
+If you get an error, like the following, you might need to fix your discord application.
+```
+[Nest] 28  - 06/09/2023, 7:41:35 PM   DEBUG [JellyinPlaystateService] Reported playback capabilities sucessfully
+/app/node_modules/@discordjs/ws/dist/index.js:1066
+        throw new Error("Used disallowed intents");
+```
+
+Ensure, that you've set the intents correctly:
+![](https://media.discordapp.net/attachments/1116815857088213053/1116818245845004288/image.png?width=1165&height=506)
+
+You might need to re-invite your bot after updating those.
+If this doesn't work, you need to re-create the application.
