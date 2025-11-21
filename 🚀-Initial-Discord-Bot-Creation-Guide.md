@@ -50,7 +50,7 @@ This is important, because [Discord Bots are frequently used to destroy servers]
 
 With this out of the way, let's get your fancy new bot added to your Discord!
 
-## Step 5: Configure Invitation Links
+### Step 5: Configure Invitation Links
 First, navigate to the "Installation" page in the navigation on the left:
 <img width="244" height="466" alt="image" src="https://github.com/user-attachments/assets/0a10768d-2ca2-4231-9c19-55ad69fc65ee" />
 
@@ -58,7 +58,7 @@ Next, disable the ``User Install`` option at the top of the page, since the bot 
 
 <img width="1028" height="474" alt="image" src="https://github.com/user-attachments/assets/d55e15b5-9dc4-4342-b8bc-e6ddf97a3d1e" />
 
-## Step 6: Configure Install Settings
+### Step 6: Configure Install Settings
 Before we can invite the bot, it is crucial that you configure the install settings correctly.
 Otherwise, the bot cannot join channels, talk or interact with user messages.
 
@@ -81,7 +81,7 @@ After this, submit the change:
 
 <img width="1017" height="250" alt="image" src="https://github.com/user-attachments/assets/f8a084fc-8789-4f36-89d8-2b1d8c96cbea" />
 
-## Step 7: Inviting the bot
+### Step 7: Inviting the bot
 Finally, it is time to add the bot.
 Scroll up on the page and click this small copy button.
 
