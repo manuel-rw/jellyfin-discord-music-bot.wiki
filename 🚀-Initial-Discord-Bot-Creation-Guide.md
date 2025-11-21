@@ -1,57 +1,50 @@
-Thank you for deciding to give this a shot!
-This short guide will guide you through the process of registering your Discord Bot at Discord.
+First, you need to create a bot in the developer portal of Discord.
+Please read through this guide carefully, since minor deviations will cause errors with [Discord Intents](https://discord.com/developers/docs/events/gateway#gateway-intents) and other issues.
 
-## Step 1: Creating your Discord Bot
-This Discord bot requires you, to register your own Discord application.
-No worries, this is not complicated and can be done under 5 minutes.
-
-### Step 1.1: Creating an Application
+### Step 1: Creating an Application
 Go to https://discord.com/developers/applications and click on the "New Application" button.
 
-![image](https://user-images.githubusercontent.com/30572287/208323394-f83dc999-479e-4a50-8572-39ae46291eab.png)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ab3770fe-1abf-4250-bb47-241b10340914" />
 
-Then, you'll be prompted for an application name.
-This is not the name, that will be shown in Discord.
-Instead, it is only for you to remember what this application does.
+Next, a popup will open.
+1. Enter "Jellyfin Discord Bot" as the name.
+2. Accept the Discord terms of service and developer policy
+3. Submit the form using the ``Create`` button
+4. Confirm and solve the Captcha if you're prompted for it
 
-![image](https://user-images.githubusercontent.com/30572287/208323506-2dcb31e1-1f6c-4b23-8a50-752ba8a1c89a.png)
+<img width="527" height="351" alt="image" src="https://github.com/user-attachments/assets/cadc7481-8e0e-40da-a441-6f39bea81083" />
 
-Make sure to check the checkbox below to agree to the required ToS and policy.
+### Step 2: Configuring the Bot
+Next, we'll configure the bot to have a profile picture and a more useful username.
+To get started, click on the left side on ``Bot``:
 
-### Step 1.2: Add a bot to your application
-An application is not necessarily a bot. For this reason, we need to add a bot to this application.
-Click on the "Bot" tab:
+<img width="240" height="318" alt="image" src="https://github.com/user-attachments/assets/94f492f9-13b1-452e-b7e6-03c40c149b24" />
 
-![image](https://user-images.githubusercontent.com/30572287/208323584-5ab1d2c7-74c1-4e42-8a30-7fc09f7d2f3e.png)
+Then, you can change the profile picture to something of your own or the "official" profile picture by clicking on it and uploading a picture (may also be a GIF). You can download the official picture by <a href="https://raw.githubusercontent.com/manuel-rw/jellyfin-discord-music-bot/refs/heads/dev/images/icons/jellyfin-icon-squared.png" target="_blank">clicking on this link</a>, right clicking on the page and click "Save as".
 
-Then, click on the "Add Bot" button on the right side:
+<img width="462" height="231" alt="image" src="https://github.com/user-attachments/assets/cc051c75-63f0-44da-9393-ade11e729ed0" />
 
-![image](https://user-images.githubusercontent.com/30572287/208323603-bb74f5b1-4e0d-436c-a25f-e9a631a0db26.png)
+Next, scroll down to "Username" and enter a more useful username.
+This can be anything, but must not be in use by another user.
+After you're done, don't forget to Save changes by clicking the button at the bottom.
 
-Confirm your action by pressing the "Yes, do it!" button:
-
-![image](https://user-images.githubusercontent.com/30572287/208323621-ec3c4238-5977-48ad-ab05-a4548f596d1d.png)
-
-### Step 1.3: Securing your bot
-
-By default, everyone can invite this bot to any server.
-This is bad, because they could exploit vulnerabilities to harm you.
-
-For this reason, please uncheck the "Public bot" switch:
-
-![image](https://user-images.githubusercontent.com/30572287/208323701-c85fe349-f163-4023-9683-143aa64cfbc1.png)
-
-Next, check the "message content intent" switch:
-
-![image](https://user-images.githubusercontent.com/30572287/208374921-ab2afdee-8c8e-43bd-b624-daf3009864c1.png)
+<img width="1002" height="262" alt="image" src="https://github.com/user-attachments/assets/20e111ed-436e-4cbe-a10e-6faa927526b2" />
 
 
-Make sure to save your changes using the banner blow:
+> [!TIP]
+> Some usernames, such as ``Discord``, may be blocked. Choose your username wisely!
 
-![image](https://user-images.githubusercontent.com/30572287/208972892-8d635387-64e7-4197-b228-c2a57fda8b97.png)
+### Step 3: Securing your bot
+Next, let's configure some security settings for your bot.
 
+- Disable the ``Public Bot`` switch. By default, everyone can invite your bot to any server if they have the link. This is generally not something you want, since the bot can only be in one voice channel at a time.
+- Enable the ``Message Content Intent``. This enables the bot to read messages and their contents which is needed for it to work.
 
-### Step 1.4: Inviting your bot
+Again; don't forget to click ``Save Changes`` at the bottom.
+
+<img width="990" height="819" alt="image" src="https://github.com/user-attachments/assets/c6bfa101-e901-4cfe-8985-f41803472850" />
+
+### Step 4: Inviting your bot
 
 Now, it's time to invite your shiny new bot to your server.
 Simply click on ``Oauth`` and a new menu selection will show up.
@@ -80,7 +73,7 @@ You're good to go to the next step, when you see this popup:
 
 ![image](https://user-images.githubusercontent.com/30572287/208972983-e0e46ee8-cf19-4f80-9ad4-5b2dce40a61f.png)
 
-## Step 2: Running the bot itself
+### Step 2: Running the bot itself
 Until now, you just have configured the bot application for Discord.
 Now, you need to host it somewhere.
 
