@@ -103,4 +103,4 @@ You're good to go to the next step, when you see this popup:
 
 -------
 
-## [Click here for going to the next chapter of this guide and finishing your installation](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Installation)
+## [Click here for going to the next chapter of this guide and finishing your installation](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/Bot-Installation)
