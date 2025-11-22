@@ -8,6 +8,6 @@
 ## Installation
 This Bot must be selfhosted and requires a running instance of [Emby](https://emby.media/) or [Jellyfin](https://jellyfin.org/). Additionally, it requires a [Discord](https://discord.com/) account. Please follow the guide:
 
-1. Follow the [Initial Bot Creation Guide](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Initial-Discord-Bot-Creation-Guide)
+1. Follow the [Initial Bot Creation Guide](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Discord-Bot-Guide)
 2. Follow the [Installation Guide](https://github.com/manuel-rw/jellyfin-discord-music-bot/wiki/%F0%9F%9A%80-Installation)
 3. You're done! Enjoy :)
