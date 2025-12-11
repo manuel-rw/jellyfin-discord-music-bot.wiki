@@ -171,6 +171,17 @@ If all previous steps went well, you can now start the bot.
 pnpm start:prod
 ```
 
+#### Updating
+To update when running from source, perform the following steps:
+
+1. Take a backup of your env file or environment variables
+2. Run ``git checkout master``
+3. Run ``git pull``
+4. Read release notes for any additional changed needed when running from source
+5. Run ``pnpm i``
+6. Run ``pnpm build``
+7. Run ``pnpm start:prod``
+
 ## Common issues
 ### Disallowed intent
 If you get an error, like the following, you might need to fix your discord application.
