@@ -46,6 +46,11 @@ ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest
 ```
 Replace the respective environment variables with your previously copied token, the address of your Jellyfin and the username and password of a Jellyfin user.
 
+#### Updating
+- Stop the docker container using ``docker container stop <container-name>``
+- Delete the container and prune the images: ``docker container rm <container-name>`` and ``docker image prune``.
+- Rerun the installation command (``docker run ...``)
+
 ### Docker (compose) (RECOMMEND)
 You must install the following software:
 - Docker
@@ -64,6 +69,13 @@ services:
       - JELLYFIN_AUTHENTICATION_PASSWORD=
     image: 'ghcr.io/manuel-rw/jellyfin-discord-music-bot:latest'
 ```
+
+#### Updating
+
+1. Check for any braking changes
+2. Run ``docker compose down``
+3. Run ``docker compose pull``
+4. Run ``docker compose up -d``
 
 ### Kubernetes
 
