@@ -121,7 +121,7 @@ spec:
 <ul>
 <li>Git</li>
 <li>NodeJs</li>
-<li>Yarn</li>
+<li>pnpm</li>
 <li>FFmpeg</li>
 </ul>
 
@@ -135,7 +135,7 @@ cd jellyfin-discord-music-bot/
 <b>Step 2: Install dependencies</b>
 
 ```bash
-yarn
+pnpm i
 ```
 
 <b>Step 3: Create configuration</b>
@@ -157,7 +157,7 @@ you must create a production build.
 
 You can do this by entering
 ```bash
-yarn build
+pnpm build
 ```
 
 in the console. This will generate a new directory called ``dist/``
@@ -168,7 +168,7 @@ These files are necessary for getting the bot to work.
 If all previous steps went well, you can now start the bot.
 
 ```bash
-yarn start:prod
+pnpm start:prod
 ```
 
 ## Common issues
